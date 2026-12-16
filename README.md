@@ -2,7 +2,7 @@
 
 **DevOps & Cloud Engineer** | AWS, CI/CD, Bash automation, and infrastructure reliability
 
-I work across cloud operations, infrastructure, and technical support. My DevOps work includes AWS access and connectivity troubleshooting, Jenkins workflows, Bash automation, and incident runbooks. I also design evaluation rubrics and review model outputs for reasoning errors and unsupported claims.
+I work across cloud operations, infrastructure, and technical support. My DevOps work includes AWS access and connectivity troubleshooting, Jenkins workflows, Bash automation, and incident runbooks.
 
 ## Featured engineering work
 
